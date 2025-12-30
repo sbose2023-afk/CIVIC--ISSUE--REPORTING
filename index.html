@@ -1,0 +1,253 @@
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civic Issues Reporting Platform</title>
+    <style>
+        body {
+            font-size: 18px;
+            font-family: ALGERIANS ,sans-serif;
+            background-color: #f4f3f3;
+    
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #a03c02;
+            color: rgb(254, 249, 254);
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        main {
+            margin: 20px;
+            padding: 20px;
+            background-color: rgb(241, 215, 199);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #333;
+            font-size: 32px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            font-weight: bold;
+            display: block;
+            font-size: 20px;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        .form-group button {
+            background-color:  #5face3;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 25px;
+        }
+        .form-group button:hover {
+            background-color: #20ad13fa;
+        }
+        .status-check {
+            margin-top: 30px;
+        }
+        .status-check input {
+            padding: 10px;
+            width: 200px;
+            margin-right: 10px;
+        }
+        footer {
+            background-color: #b82b21;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+
+        }
+        #potholes{
+            height: 212px;
+            width: 300px;
+            margin-left:90px;
+            margin-right: 5px;
+        }
+        #garbage{
+            height:212px;
+            width:300px;
+             margin-left:5px;
+            margin-right: 5px;
+        }
+        #brokenstreetlight{
+            height:212px;
+            width:300px;
+             margin-left:5px;
+            margin-right: 5px;
+        }
+        #waterleakage{
+            height: 212px;
+            width: 300px;
+             margin-left:5px;
+            margin-right: 90px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Civic Issues Reporting Platform</h1>
+    <p>Report issues like garbage, broken street lights, potholes, etc., and track their status!</p>
+</header>
+
+<main>
+    <h2>Report a Civic Issue</h2>
+    <img src="https://images.mid-day.com/images/images/2020/aug/eastern-potholes_l.jpg" alt="" id="potholes">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6t3jeMQ6iqDZPgc1atTj5q3yxFHW2117ztQ&s" alt="" id= "garbage">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRL75YTa81vFaV8aYkBpEiVGYWdasteRYGdg&s" alt="" id="brokenstreetlight">
+    <img src="https://thumbs.dreamstime.com/b/burst-water-main-cars-driving-flooded-road-caused-31904587.jpg" alt="" id="waterleakage">
+
+    <form id="report-form">
+         <div class="form-group">
+        
+            <label for="Name of the User">Name of the user:</label>
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+         </div>
+        <div class="form-group">
+            <label for="issue-type">Type of Issue:</label>
+            <select id="issue-type" required>
+                <option value="" disabled selected>Select an issue</option>
+                <option value="garbage">Garbage on Roads</option>
+                <option value="street-light">Broken Street Light</option>
+                <option value="water-leakage">Water Leakage</option>
+                <option value="potholes">Potholes</option>
+                <option value="damaged-property">Damaged Public Property</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+        
+            <label for="location">Location of the Issue:</label>
+            <input type="text" id="location" placeholder="Enter location" required>
+        </div>
+        
+
+        <div class="form-group">
+            <label for="description">Description of the Issue:</label>
+            <textarea id="description" placeholder="Provide a brief description of the issue" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="image">Upload an Image (Optional):</label>
+            <input type="file" id="image">
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Submit Report</button>
+        </div>
+    </form>
+
+    <div class="status-check">
+        <h2>Check the Status of Your Report</h2>
+        <div class="form-group">
+            <label for="report-id">Enter Report ID:</label>
+            <input type="text" id="report-id" placeholder="Enter your report ID">
+            <button><a href="user1-login.html">Click Here</a></button>
+            
+        </div>
+
+        <div id="status-result"></div>
+    </div>
+    <div style="display: flex; justify-content: center;">
+    
+    <a href="sneha2.html" 
+       style="background-color: rgb(103, 194, 118); 
+              color: white; 
+              padding: 15px 30px; 
+              text-decoration: none; 
+              display: inline-block; 
+              text-align: center; 
+              border-radius: 5px; 
+              font-family: Arial, sans-serif;
+              margin: 0;">
+              Visit Admin Dashboard !
+    </a>
+  
+  </div>
+  
+   
+  
+</main>
+
+<footer>
+   @ 2025 Civic Issue Reporting. All Rights Reserved.
+</footer>
+
+<script>
+    // Simulating submission and tracking of reports
+    const reportData = {};
+
+    document.getElementById('report-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+        const issueType = document.getElementById('issue-type').value;
+        const location = document.getElementById('location').value;
+        const description = document.getElementById('description').value;
+        const image = document.getElementById('image').files[0];
+        
+        // Generate a random report ID for the new report
+        const reportId = Math.random().toString(36).substr(2, 9);
+
+        // Store report data
+        reportData[reportId] = {
+            issueType,
+            location,
+            description,
+            image: image ? image.name : null,
+            status: "Reported"
+        };
+
+        alert('Your report has been submitted successfully!\nYour Report ID is: ' + reportId);
+        document.getElementById('report-form').reset();
+    });
+
+    function checkStatus() {
+        const reportId = document.getElementById('report-id').value;
+        const resultDiv = document.getElementById('status-result');
+
+        if (reportData[reportId]) {
+            const report = reportData[reportId];
+            resultDiv.innerHTML = `
+                <h3>Report Status:</h3>
+                <p><strong>Issue Type:</strong> ${report.issueType}</p>
+                <p><strong>Location:</strong> ${report.location}</p>
+                <p><strong>Description:</strong> ${report.description}</p>
+                <p><strong>Status:</strong> ${report.status}</p>
+                ${report.image ? <p><strong>Image:</strong> ${report.image}</p> : ''}
+            `;
+        } else {
+            resultDiv.innerHTML = <p>Report ID not found. Please try again.</p>;
+        }
+    }
+</script>
+
+<div style="display: flex; justify-content: center; align-items: center; height: 100vh;"
+</div>
+
+</body>
+</html>
+
